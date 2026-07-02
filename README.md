@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0,0d1117,f0a940&height=210&section=header&text=Vikash%20Kumar&fontSize=50&fontColor=f0a940&animation=fadeIn&fontAlignY=35&desc=AI-Native%20Full%20Stack%20Engineer%20%7C%20MERN%20%7C%20React%20Native%20%7C%20MCP%20%7C%20AWS&descAlignY=55&descSize=14&descColor=aaaaaa" width="100%"/>
 
 <!-- <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2400&pause=800&color=F0A940&center=true&vCenter=true&repeat=true&width=800&lines=AI-Native+Engineer+%7C+MCP+Protocol+%7C+LLM-Driven+Product+Features;Shipped+to+10K%2B+users+%40+Sewacity+Technologies+(Play+Store+%7C+Web);React+Native+%7C+Next.js+%7C+Node.js+%7C+Docker+%7C+AWS+%7C+Redis;2%2C132+GitHub+contributions+in+the+last+year;IIT+BHU+Hackathon+2nd+%7C+TechKshitiz+1st+%7C+SDE-1+Available+Now" alt="typing" /> -->
-[![typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2400&pause=800&color=F0A940&center=true&vCenter=true&repeat=true&width=800&lines=Full+Stack+%26+React+Native+Engineer+%7C+SDE-1+%7C+Open+to+Hire;Rider+Module+%E2%80%94+BullMQ+%7C+Haversine+%7C+MySQL+%7C+React+Native+%7C+Production;Shipped+to+10K%2B+users+%40+Sewacity+Technologies+(Play+Store+%7C+Web);SevaSaathi+AI+%E2%80%94+5-Provider+LLM+Fallback+Chain+in+Production;React+Native+%7C+Next.js+%7C+Node.js+%7C+MySQL+%7C+AWS+%7C+Redis+%7C+MCP;2%2C200%2B+GitHub+contributions+in+the+last+year;IIT+BHU+Hackathon+2nd+%7C+TechKshitiz+1st+%7C+400%2B+DSA+Solved" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2400&pause=800&color=F0A940&center=true&vCenter=true&repeat=true&width=800&lines=Full+Stack+%26+React+Native+Engineer+%7C+Software+Engineer+%40+Sewacity;Rider+Module+%E2%80%94+BullMQ+%7C+Haversine+%7C+MySQL+%7C+React+Native+%7C+Production;SevaSaathi+AI+%E2%80%94+5-Provider+LLM+Fallback+Chain+in+Production;Shipped+to+10K%2B+users+%40+Sewacity+Technologies+(Play+Store+%7C+Web);React+Native+%7C+Next.js+%7C+Node.js+%7C+MySQL+%7C+AWS+%7C+Redis+%7C+MCP;2%2C200%2B+GitHub+contributions+in+the+last+year;IIT+BHU+Hackathon+2nd+%7C+TechKshitiz+1st+%7C+400%2B+DSA+Solved" alt="typing" />
 
 <br/>
 
@@ -25,37 +25,47 @@
 
 ```typescript
 const vikash: Engineer = {
-  name        : "Vikash Sharma",
-  role        : "AI-Native Full Stack Engineer - SDE-1 Aspirant",
-  education   : "B.Tech CSE-IoT @GEC Siwan, Bihar | Oct 2022 – May 2026 | CGPA: 7.44",
+  name        : "Vikash Kumar",
+  role        : "Full Stack & React Native Engineer | Software Engineer @Sewacity",
+  education   : "B.Tech CSE-IoT @GEC Siwan, Bihar | May 2026 | CGPA: 7.48",
   available   : true,
-  phone       : "",
   targeting   : ["SDE-1", "Full Stack", "React Native", "Backend", "AI-Integration"],
 
   production : {
     company      : "Sewacity Technologies Pvt Ltd",
+    role         : "Software Engineer — May 2026 to Present",
     users        : "10,000+",
     transactions : "2,000+ / month",
     playStore    : "https://play.google.com/store/apps/details?id=com.sewacity.sewacity",
     reliability  : "+40% payment success via Razorpay webhook orchestration",
-    growth       : "+36% order growth via latency-optimized REST APIs",
     security     : "-60% unauthorized access via JWT/RBAC + rate limiting + DDoS",
     failures     : "-30% payment failures via retry logic + reconciliation",
+    integrity    : "100% transaction integrity via server-side HMAC-SHA256 verification",
+  },
+
+  rider_module : {
+    status       : "Production — May 2026 to Present",
+    app          : "React Native (Expo EAS) + Node.js/Express backend",
+    database     : "MySQL with Sequelize ORM + Haversine geospatial dispatch",
+    scheduling   : "BullMQ repeatable jobs for shift reminders (Redis-backed)",
+    ai_chat      : "SevaSaathi — 5-provider fallback (Cerebras → Groq → Gemini → OpenRouter → Cloudflare Workers AI)",
+    i18n         : "Centralized language preference system",
+    apk          : "https://drive.google.com/file/d/1aj862cX7lh-GpC9-WTjROHragQtl3g7b/view",
   },
 
   stack : {
     languages  : ["TypeScript", "JavaScript", "C++", "HTML", "CSS", "SQL", "NoSQL"],
-    frontend   : ["React", "Next.js", "Tailwind CSS", "shadcn/ui", "Redux", "Zustand"],
-    backend    : ["Node.js", "Express.js", "REST APIs", "WebSockets (Socket.io)", "JWT/RBAC"],
+    frontend   : ["React", "Next.js", "Tailwind CSS", "shadcn/ui", "Zustand", "Redux"],
+    backend    : ["Node.js", "Express.js", "REST APIs", "BullMQ", "Sequelize ORM", "JWT/RBAC"],
     mobile     : ["React Native", "Expo EAS", "Firebase OTP", "AAB/IPA signing", "TestFlight"],
-    database   : ["MongoDB", "Redis", "MySQL", "PostgreSQL", "Supabase", "GridFS"],
-    cloud      : ["AWS EC2/S3/Route53", "Docker", "Kubernetes", "NGINX", "PM2", "CI/CD"],
-    ai         : ["MCP Protocol", "LLM SDK Integration", "Claude AI", "ChatGPT", "Copilot"],
+    database   : ["MySQL", "MongoDB", "Redis", "PostgreSQL", "Supabase", "GridFS"],
+    cloud      : ["AWS EC2/S3/Route53", "Docker", "NGINX", "PM2", "CI/CD"],
+    ai         : ["MCP Protocol", "LLM SDK Integration", "Multi-Provider Fallback", "Claude AI"],
   },
 
   dsa         : "400+ problems | C++ | LeetCode + GeeksforGeeks + Codeforces",
   hackathons  : ["IIT BHU Shilp'24 - 2nd Place (50+ teams)", "TechKshitiz GEC Siwan - 1st Place"],
-  leadership  : "Technical Team Lead @TechKshitiz, GEC Siwan - 20 months",
+  leadership  : "Technical Team Lead @Codex Club, GEC Siwan — 20 months",
   vision      : "SDE-1 → Senior Engineer → CTO / Technical Co-Founder",
 };
 ```
