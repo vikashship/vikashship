@@ -10,7 +10,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-vikashship.vercel.app-f0a940?style=flat-square&logo=vercel&logoColor=black&labelColor=0d1117)](https://vikashship.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vikashship-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117)](https://linkedin.com/in/vikashship)
 [![Play Store](https://img.shields.io/badge/Play%20Store-Sewacity%20App-3DDC84?style=flat-square&logo=googleplay&logoColor=white&labelColor=0d1117)](https://play.google.com/store/apps/details?id=com.sewacity.sewacity)
-[![LeetCode](https://img.shields.io/badge/LeetCode-600%2B%20Solved-FFA116?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=0d1117)](https://leetcode.com/u/vikashkrdeveloper)
+[![LeetCode](https://img.shields.io/badge/LeetCode-400%2B%20Solved-FFA116?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=0d1117)](https://leetcode.com/u/vikashkrdeveloper)
 [![Email](https://img.shields.io/badge/Hire%20Me-vikash.sde.cseiot%40gmail.com-f0a940?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:vikash.sde.cseiot@gmail.com)
 
 <img src="https://komarev.com/ghpvc/?username=vikashship&style=flat-square&color=f0a940&label=Profile+Views&labelColor=0d1117"/>
@@ -425,7 +425,7 @@ Open-source file storage API on MongoDB GridFS. Store, stream, and manage large 
 
 <br/>
 
-![LeetCode](https://img.shields.io/badge/LeetCode-600%2B%20Problems-FFA116?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=0d1117)
+![LeetCode](https://img.shields.io/badge/LeetCode-400%2B%20Problems-FFA116?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=0d1117)
 ![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Active-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white&labelColor=0d1117)
 ![Codeforces](https://img.shields.io/badge/Codeforces-C%2B%2B%20Competitive-1F8ACB?style=flat-square&logo=codeforces&logoColor=white&labelColor=0d1117)
 ![Focus](https://img.shields.io/badge/Focus-Arrays%20%7C%20Graphs%20%7C%20DP%20%7C%20Trees%20%7C%20Sliding%20Window-f0a940?style=flat-square&labelColor=0d1117)
