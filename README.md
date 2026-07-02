@@ -2,7 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0,0d1117,f0a940&height=210&section=header&text=Vikash%20Kumar&fontSize=50&fontColor=f0a940&animation=fadeIn&fontAlignY=35&desc=AI-Native%20Full%20Stack%20Engineer%20%7C%20MERN%20%7C%20React%20Native%20%7C%20MCP%20%7C%20AWS&descAlignY=55&descSize=14&descColor=aaaaaa" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2400&pause=800&color=F0A940&center=true&vCenter=true&repeat=true&width=800&lines=AI-Native+Engineer+%7C+MCP+Protocol+%7C+LLM-Driven+Product+Features;Shipped+to+10K%2B+users+%40+Sewacity+Technologies+(Play+Store+%7C+Web);React+Native+%7C+Next.js+%7C+Node.js+%7C+Docker+%7C+AWS+%7C+Redis;2%2C132+GitHub+contributions+in+the+last+year;IIT+BHU+Hackathon+2nd+%7C+TechKshitiz+1st+%7C+SDE-1+Available+Now" alt="typing" />
+<!-- <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2400&pause=800&color=F0A940&center=true&vCenter=true&repeat=true&width=800&lines=AI-Native+Engineer+%7C+MCP+Protocol+%7C+LLM-Driven+Product+Features;Shipped+to+10K%2B+users+%40+Sewacity+Technologies+(Play+Store+%7C+Web);React+Native+%7C+Next.js+%7C+Node.js+%7C+Docker+%7C+AWS+%7C+Redis;2%2C132+GitHub+contributions+in+the+last+year;IIT+BHU+Hackathon+2nd+%7C+TechKshitiz+1st+%7C+SDE-1+Available+Now" alt="typing" /> -->
+[![typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2400&pause=800&color=F0A940&center=true&vCenter=true&repeat=true&width=800&lines=Full+Stack+%26+React+Native+Engineer+%7C+SDE-1+%7C+Open+to+Hire;Rider+Module+%E2%80%94+BullMQ+%7C+Haversine+%7C+MySQL+%7C+React+Native+%7C+Production;Shipped+to+10K%2B+users+%40+Sewacity+Technologies+(Play+Store+%7C+Web);SevaSaathi+AI+%E2%80%94+5-Provider+LLM+Fallback+Chain+in+Production;React+Native+%7C+Next.js+%7C+Node.js+%7C+MySQL+%7C+AWS+%7C+Redis+%7C+MCP;2%2C200%2B+GitHub+contributions+in+the+last+year;IIT+BHU+Hackathon+2nd+%7C+TechKshitiz+1st+%7C+400%2B+DSA+Solved" alt="typing" />
 
 <br/>
 
@@ -52,7 +53,7 @@ const vikash: Engineer = {
     ai         : ["MCP Protocol", "LLM SDK Integration", "Claude AI", "ChatGPT", "Copilot"],
   },
 
-  dsa         : "600+ problems | C++ | LeetCode + GeeksforGeeks + Codeforces",
+  dsa         : "400+ problems | C++ | LeetCode + GeeksforGeeks + Codeforces",
   hackathons  : ["IIT BHU Shilp'24 - 2nd Place (50+ teams)", "TechKshitiz GEC Siwan - 1st Place"],
   leadership  : "Technical Team Lead @TechKshitiz, GEC Siwan - 20 months",
   vision      : "SDE-1 → Senior Engineer → CTO / Technical Co-Founder",
@@ -481,7 +482,7 @@ Full stack from mobile to infra. Built for 10K+ users as a solo contributor. I d
 
 ![Badge](https://img.shields.io/badge/Scalable%20Architecture-3b82f6?style=flat-square&labelColor=0d1117)
 
-Security-hardened APIs, event-driven design, fault-tolerant webhook systems. Docker, AWS, CI/CD, NGINX in production. Strong DSA foundation (600+ problems). Code that survives proper code review.
+Security-hardened APIs, event-driven design, fault-tolerant webhook systems. Docker, AWS, CI/CD, NGINX in production. Strong DSA foundation (400+ problems). Code that survives proper code review.
 
 </td>
 <td width="33%" valign="top">
@@ -503,10 +504,10 @@ I understand MCP protocol architecture end-to-end - not just API calls. I've shi
 ## Currently
 
 ```
-  Open for     →  SDE-1 / Full Stack / React Native / Backend / AI-Integration roles
-  Building     →  Razorpay Webhook Debugger SaaS (MVP scoping)
-  Integrating  →  Meta Ads FBSDK + Conversions API (server-side, production)
-  Learning     →  MCP tooling, AI-connected developer utilities
+  Open for     →  SDE-1 / Full Stack / React Native / Backend roles
+  Shipping     →  Rider module (RN app + backend) — production at Sewacity
+  Building     →  SevaSaathi AI chat (5-provider free-tier LLM fallback chain)
+  Leading      →  Junior developer team — architecture + implementation direction
   DSA          →  Medium → Hard (Graphs, DP, System Design)
   Vision       →  SDE-1 → Senior Engineer → CTO / Technical Co-Founder
 ```
