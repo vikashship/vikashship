@@ -1,9 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0,0d1117,f0a940&height=210&section=header&text=Vikash%20Kumar&fontSize=50&fontColor=f0a940&animation=fadeIn&fontAlignY=35&desc=AI-Native%20Full%20Stack%20Engineer%20%7C%20MERN%20%7C%20React%20Native%20%7C%20MCP%20%7C%20AWS&descAlignY=55&descSize=14&descColor=aaaaaa" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0,0d1117,f0a940&height=210&section=header&text=Vikash%20Kumar&fontSize=50&fontColor=f0a940&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Engineer%20%7C%20MERN%20%7C%20Next.js%20%7C%20React%20Native%20(Expo)%20%7C%20AWS&descAlignY=55&descSize=14&descColor=aaaaaa" width="100%"/>
 
-<!-- <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2400&pause=800&color=F0A940&center=true&vCenter=true&repeat=true&width=800&lines=AI-Native+Engineer+%7C+MCP+Protocol+%7C+LLM-Driven+Product+Features;Shipped+to+10K%2B+users+%40+Sewacity+Technologies+(Play+Store+%7C+Web);React+Native+%7C+Next.js+%7C+Node.js+%7C+Docker+%7C+AWS+%7C+Redis;2%2C132+GitHub+contributions+in+the+last+year;IIT+BHU+Hackathon+2nd+%7C+TechKshitiz+1st+%7C+SDE-1+Available+Now" alt="typing" /> -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2400&pause=800&color=F0A940&center=true&vCenter=true&repeat=true&width=800&lines=Full+Stack+%26+React+Native+Engineer+%7C+Software+Engineer+%40+Sewacity;Rider+Module+%E2%80%94+BullMQ+%7C+Haversine+%7C+MySQL+%7C+React+Native+%7C+Production;SevaSaathi+AI+%E2%80%94+5-Provider+LLM+Fallback+Chain+in+Production;Shipped+to+10K%2B+users+%40+Sewacity+Technologies+(Play+Store+%7C+Web);React+Native+%7C+Next.js+%7C+Node.js+%7C+MySQL+%7C+AWS+%7C+Redis+%7C+MCP;2%2C200%2B+GitHub+contributions+in+the+last+year;IIT+BHU+Hackathon+2nd+%7C+TechKshitiz+1st+%7C+400%2B+DSA+Solved" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2400&pause=800&color=F0A940&center=true&vCenter=true&repeat=true&width=800&lines=Full+Stack+%26+React+Native+Engineer+%7C+Software+Engineer+%40+Sewacity;Rider+Module+%E2%80%94+BullMQ+%7C+Haversine+%7C+MySQL+%7C+React+Native+%7C+Production;SevaSaathi+AI+%E2%80%94+5-Provider+LLM+Fallback+Chain+in+Production;Shipped+to+10K%2B+users+%40+Sewacity+Technologies+(Play+Store+%7C+Web);React+Native+%7C+Next.js+%7C+Node.js+%7C+MySQL+%7C+AWS+%7C+Redis;IIT+BHU+Hackathon+2nd+%7C+TechKshitiz+1st+%7C+400%2B+DSA+Solved" alt="typing" />
 
 <br/>
 
@@ -27,28 +26,27 @@
 const vikash: Engineer = {
   name        : "Vikash Kumar",
   role        : "Full Stack & React Native Engineer | Software Engineer @Sewacity",
-  education   : "B.Tech CSE-IoT @GEC Siwan, Bihar | May 2026 | CGPA: 7.48",
+  education   : "B.Tech CSE-IoT @GEC Siwan, Bihar | May 2026 | CGPA: 7.53",
   available   : true,
-  targeting   : ["SDE-1", "Full Stack", "React Native", "Backend", "AI-Integration"],
+  targeting   : ["SDE-1", "Full Stack", "React Native", "Backend", "Cloud"],
 
   production : {
     company      : "Sewacity Technologies Pvt Ltd",
-    role         : "Software Engineer — May 2026 to Present",
+    role         : "Software Engineer — Jan 2026 to Present (Intern: Jun 2024 — Jun 2025)",
     users        : "10,000+",
     transactions : "2,000+ / month",
     playStore    : "https://play.google.com/store/apps/details?id=com.sewacity.sewacity",
     reliability  : "+40% payment success via Razorpay webhook orchestration",
-    security     : "-60% unauthorized access via JWT/RBAC + rate limiting + DDoS",
-    failures     : "-30% payment failures via retry logic + reconciliation",
-    integrity    : "100% transaction integrity via server-side HMAC-SHA256 verification",
   },
 
   rider_module : {
-    status       : "Production — May 2026 to Present",
+    status       : "Production",
     app          : "React Native (Expo EAS) + Node.js/Express backend",
     database     : "MySQL with Sequelize ORM + Haversine geospatial dispatch",
     scheduling   : "BullMQ repeatable jobs for shift reminders (Redis-backed)",
     ai_chat      : "SevaSaathi — 5-provider fallback (Cerebras → Groq → Gemini → OpenRouter → Cloudflare Workers AI)",
+    payouts      : "Vendor settlements: wallet credit per cycle, bank payout via Cashfree Payouts",
+    tracking     : "Socket.io real-time tracking + geofencing + Redis TTL idle detection",
     i18n         : "Centralized language preference system",
     apk          : "https://drive.google.com/file/d/1aj862cX7lh-GpC9-WTjROHragQtl3g7b/view",
   },
@@ -60,70 +58,35 @@ const vikash: Engineer = {
     mobile     : ["React Native", "Expo EAS", "Firebase OTP", "AAB/IPA signing", "TestFlight"],
     database   : ["MySQL", "MongoDB", "Redis", "PostgreSQL", "Supabase", "GridFS"],
     cloud      : ["AWS EC2/S3/Route53", "Docker", "NGINX", "PM2", "CI/CD"],
-    ai         : ["MCP Protocol", "LLM SDK Integration", "Multi-Provider Fallback", "Claude AI"],
+    ai         : ["LLM Integration", "Multi-Provider Fallback", "Claude AI"],
   },
 
   dsa         : "400+ problems | C++ | LeetCode + GeeksforGeeks + Codeforces",
   hackathons  : ["IIT BHU Shilp'24 - 2nd Place (50+ teams)", "TechKshitiz GEC Siwan - 1st Place"],
-  leadership  : "Technical Team Lead @Codex Club, GEC Siwan — 20 months",
+  leadership  : "Founded Codex, a student tech community at GEC Siwan",
   vision      : "SDE-1 → Senior Engineer → CTO / Technical Co-Founder",
 };
 ```
 
 ---
 
-## AI-Native Engineering
+## AI Integration
 
-> **Not a chatbot wrapper.** Real architectural integration of AI and LLM reasoning into production systems via MCP Protocol - the same pattern powering Claude, Cursor, and next-gen AI tooling.
+> SevaSaathi AI chat in production with automatic failover across 5 LLM providers.
 
-<div align="center">
-
-```
-  User Input  →  LLM (Claude/GPT)  →  MCP Protocol  →  Tools / APIs / DB / IoT  →  Result
-      │                │                    │                     │                     │
-   Natural         Reasoning            JSON-RPC 2.0         MongoDB • Redis        Structured
-   language        over live            Tool contracts        RFID • REST             output back
-   prompt          context              (Host→Client→Server)  Sensors • GridFS       to product UI
-```
-
-</div>
-
-**My AI Integration Stack**
+**Tools I use**
 
 [![Claude](https://img.shields.io/badge/Claude%20AI-CC785C?style=flat-square&logo=anthropic&logoColor=white&labelColor=0d1117)](https://anthropic.com)
 [![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=flat-square&logo=openai&logoColor=white&labelColor=0d1117)](https://openai.com)
 [![Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=github&logoColor=white&labelColor=0d1117)](https://copilot.github.com)
-[![MCP](https://img.shields.io/badge/MCP%20Protocol-f0a940?style=flat-square&labelColor=0d1117)](https://modelcontextprotocol.io)
 [![Antigravity](https://img.shields.io/badge/Antigravity%20AI%20Editor-7c3aed?style=flat-square&labelColor=0d1117)](#)
 
 **How I use each tool in my actual workflow:**
 
-- **Claude AI** - architecture decisions, writing technical documentation, code review, system design walkthroughs, and MCP server implementation. I don't use it to write code blindly - I use it to think through design tradeoffs before touching the keyboard.
+- **Claude AI** - architecture decisions, writing technical documentation, code review and system design walkthroughs. I don't use it to write code blindly - I use it to think through design tradeoffs before touching the keyboard.
 - **ChatGPT** - quick syntax fixes, exploring multiple approaches to the same problem, rubber-duck debugging on unfamiliar APIs, generating test cases.
 - **GitHub Copilot** - in-editor code completion, reducing boilerplate in repetitive patterns (route handlers, schema definitions), and surfacing API signatures mid-flow.
 - **Antigravity AI Editor** - AI-native editor for faster development loops with embedded LLM assistance.
-
-**MCP in production (Academic Management System):**
-
-```typescript
-// MCP Server: academic-intelligence
-// Architecture: Host (Claude) → MCP Client → MCP Server → MongoDB + RFID sensors
-// Transport: JSON-RPC 2.0 over stdio
-
-const tools = [
-  {
-    name: "get_student_recommendations",
-    // LLM receives live student context → reasons → returns structured suggestions
-    // Zero prompt leakage. Typed contracts. Auditable tool calls.
-  },
-  {
-    name: "analyze_performance_patterns",
-    // Connects LLM reasoning to MongoDB aggregation pipelines directly
-  }
-];
-// Result: AI-powered personalized resource recommendations running in production
-// User → LLM → MCP → MongoDB + RFID → Personalized response
-```
 
 ---
 
@@ -136,11 +99,6 @@ const tools = [
 | Users Served | **10,000+** | Web platform + React Native app (Play Store) |
 | Monthly Transactions | **2,000+** | Razorpay payment pipeline |
 | Payment Reliability | **+40%** | Webhook orchestration + retry logic + idempotency |
-| Order Growth | **+36%** | Latency-optimized REST APIs + geo-aware backend |
-| Unauthorized Access | **-60%** | JWT/RBAC + rate limiting + DDoS safeguards |
-| Payment Failures | **-30%** | Failure reconciliation layer + dead-letter logging |
-| Transaction Integrity | **100%** | Server-side Razorpay HMAC-SHA256 verification |
-| GitHub Contributions | **2,132** | Last 12 months - consistent daily engineering |
 
 </div>
 
@@ -275,7 +233,7 @@ const tools = [
 **Sewacity Mobile App - iOS + Android**
 
 [![Play Store](https://img.shields.io/badge/Play%20Store-Live%20Production-3DDC84?style=flat-square&logo=googleplay&labelColor=0d1117)](https://play.google.com/store/apps/details?id=com.sewacity.sewacity)
-[![TestFlight](https://img.shields.io/badge/iOS-TestFlight%20Beta-0D96F6?style=flat-square&logo=apple&labelColor=0d1117)](https://github.com/vikashship)
+[![App Store](https://img.shields.io/badge/App%20Store-iOS-0D96F6?style=flat-square&logo=apple&labelColor=0d1117)](https://apps.apple.com/in/app/sewacity/id6737736747)
 
 ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black&labelColor=0d1117)
 ![Expo EAS](https://img.shields.io/badge/Expo%20EAS-000020?style=flat-square&logo=expo&logoColor=white&labelColor=0d1117)
@@ -283,7 +241,7 @@ const tools = [
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black&labelColor=0d1117)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=0d1117)
 
-Production React Native app - **10K+ users, 2K+ monthly orders**. Redux state, Firebase OTP auth, server-side Razorpay verification, real-time order tracking, geo-location. Expo EAS builds with AAB signing (Play Store) and IPA distribution (Apple Dev Console + TestFlight).
+Production React Native app - **10K+ users, 2K+ monthly transactions**. Redux state, Firebase OTP auth, server-side Razorpay verification, real-time order tracking, geo-location. Expo EAS builds with AAB signing (Play Store) and IPA distribution (Apple Dev Console + TestFlight).
 
 </td>
 <td width="50%" valign="top">
@@ -319,16 +277,15 @@ Built for TechKshitiz, GEC Siwan - ran a **live contest for 300+ students simult
 </td>
 <td width="50%" valign="top">
 
-**Academic & Library Management System (AI + IoT)**
+**Smart Library Management System**
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-f0a940?style=flat-square&logo=vercel&logoColor=black&labelColor=0d1117)](https://github.com/vikashship)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-f0a940?style=flat-square&logo=vercel&logoColor=black&labelColor=0d1117)](https://academy.devconfig.in)
 
-![MCP AI](https://img.shields.io/badge/MCP%20AI-CC785C?style=flat-square&logo=anthropic&logoColor=white&labelColor=0d1117)
-![RFID IoT](https://img.shields.io/badge/RFID%20IoT-22c55e?style=flat-square&labelColor=0d1117)
-![JWT/RBAC](https://img.shields.io/badge/JWT%2FRBAC-black?style=flat-square&logo=jsonwebtokens&labelColor=0d1117)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white&labelColor=0d1117)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs&labelColor=0d1117)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white&labelColor=0d1117)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white&labelColor=0d1117)
 
-Campus management with **RFID automation**, MCP-based LLM recommendation engine, layered RBAC, coursework workflows, scheduling, and digital repository. Real MCP server implementation connecting LLM reasoning to live MongoDB + IoT sensor data.
+Searchable digital catalog (book search from about 1.5 hours to seconds), online book issue approvals (1-2 days to same day), automated fines with Razorpay payment, QR-based entry/exit tracking, and encrypted community chat with automatic retry and idempotent handling.
 
 </td>
 </tr>
@@ -357,7 +314,7 @@ Open-source file storage API on MongoDB GridFS. Store, stream, and manage large 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=0d1117)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=0d1117)
 
-`React.lazy()` on 13 components, JSON-LD structured data, SEO via `react-helmet-async`, Google Search Console verified, Lighthouse-optimized LCP/FCP. Live MCP/AI architecture diagram with animated data flow. Branch: `feat/full-portfolio-v3`.
+`React.lazy()` on 13 components, JSON-LD structured data, SEO via `react-helmet-async`, Google Search Console verified, Lighthouse-optimized LCP/FCP. Branch: `feat/full-portfolio-v3`.
 
 </td>
 </tr>
@@ -381,7 +338,7 @@ Open-source file storage API on MongoDB GridFS. Store, stream, and manage large 
              + Redis retry queue with exponential backoff
              + Cron-based failure reconciliation job
              + Dead-letter log for manual audit trail
-  Result   : +40% transaction success, -30% failures, 100% integrity
+  Result   : +40% payment reliability
 ```
 
 ---
@@ -405,7 +362,7 @@ Open-source file storage API on MongoDB GridFS. Store, stream, and manage large 
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vikashship&bg_color=0d1117&color=f0a940&line=f0a940&point=ffffff&area=true&area_color=f0a94018&hide_border=true&custom_title=Contribution%20Activity%20%E2%80%94%202%2C132%20contributions%20in%20the%20last%20year" width="97%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vikashship&bg_color=0d1117&color=f0a940&line=f0a940&point=ffffff&area=true&area_color=f0a94018&hide_border=true" width="97%"/>
 
 <br/>
 
@@ -449,16 +406,13 @@ Open-source file storage API on MongoDB GridFS. Store, stream, and manage large 
 <br/><sub>GEC Siwan - led and won the hackathon</sub>
 </td>
 <td align="center" width="33%">
-<img src="https://img.shields.io/badge/Tech%20Team%20Lead-20%20Months-f0a940?style=for-the-badge&labelColor=0d1117"/>
-<br/><sub>TechKshitiz org, GEC Siwan</sub>
+<img src="https://img.shields.io/badge/Founder-Codex-f0a940?style=for-the-badge&labelColor=0d1117"/>
+<br/><sub>Student tech community, GEC Siwan</sub>
 </td>
 </tr>
 <tr>
 <td align="center">
 <img src="https://img.shields.io/badge/GitHub%20Dev%20Program-Pro%20Member-white?style=for-the-badge&logo=github&labelColor=0d1117"/>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/2%2C132%20Contributions-Last%2012%20Months-22c55e?style=for-the-badge&labelColor=0d1117"/>
 </td>
 <td align="center">
 <img src="https://img.shields.io/badge/Hostinger%20VPS-Since%20Sep%202023-673DE6?style=for-the-badge&logo=hostinger&labelColor=0d1117"/>
@@ -483,7 +437,7 @@ Open-source file storage API on MongoDB GridFS. Store, stream, and manage large 
 
 ![Badge](https://img.shields.io/badge/Full%20Ownership-f0a940?style=flat-square&labelColor=0d1117)
 
-Full stack from mobile to infra. Built for 10K+ users as a solo contributor. I don't wait for tickets - I find bottlenecks, scope the fix, and ship. Built for early-stage velocity where every engineer counts.
+Full stack from mobile to infra. Built for 10K+ users, leading 2-3 interns. I don't wait for tickets - I find bottlenecks, scope the fix, and ship. Built for early-stage velocity where every engineer counts.
 
 </td>
 <td width="33%" valign="top">
@@ -499,9 +453,9 @@ Security-hardened APIs, event-driven design, fault-tolerant webhook systems. Doc
 
 **AI-First Products**
 
-![Badge](https://img.shields.io/badge/MCP%20%2B%20AI%20Native-CC785C?style=flat-square&labelColor=0d1117)
+![Badge](https://img.shields.io/badge/LLM%20Integration-CC785C?style=flat-square&labelColor=0d1117)
 
-I understand MCP protocol architecture end-to-end - not just API calls. I've shipped LLM-driven features in production with real data contracts and typed tool schemas. No brittle prompt hacks.
+I've shipped an LLM-driven chat feature in production with automatic failover across 5 providers.
 
 </td>
 </tr>
@@ -543,6 +497,6 @@ Open to **SDE-1, Full Stack, React Native, and Backend roles** at startups and p
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=f0a940,1a1a2e,0d1117&height=120&section=footer&animation=fadeIn" width="100%"/>
 
-<sub><strong>Vikash Sharma</strong> &nbsp;-&nbsp; Built with intent. Every commit ships toward production.</sub>
+<sub><strong>Vikash Kumar</strong> &nbsp;-&nbsp; Built with intent. Every commit ships toward production.</sub>
 
 </div>
